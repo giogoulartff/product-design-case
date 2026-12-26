@@ -22,4 +22,4 @@ migracao/         case da migração para o 3D (index.html + media/)
 O site é estático (HTML e CSS), sem etapa de build.
 
 ## Observações
-Os resultados dos cases são qualitativos, com base na minha observação durante os projetos. REVISAR: confirmar autorização para divulgar imagens e vídeos antes de tornar público.
+Os resultados dos cases são qualitativos, com base na minha observação durante os projetos. 
