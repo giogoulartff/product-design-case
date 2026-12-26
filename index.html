@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Giovana Goulart | Portfólio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;1,400&family=Instrument+Serif&family=Pinyon+Script&display=swap">
+<style>
+/* Identidade do Sales Kit: creme com fios, sálvia, lilás, menta, laranja e estrelas de 12 pontas */
+:root{--cream:#fbf9e9;--sage:#6e7d63;--forest:#34462f;--lilac:#d9c6ff;--mint:#c9edb9;--orange:#ff914d;--stone:#dddcd8;--ink:#14130f;color-scheme:light}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,sans-serif}
+*{box-sizing:border-box}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;text-transform:uppercase;line-height:.98;margin:0;text-wrap:balance}
+h1 i,h2 i{display:block;font:400 .68em/1.15 'Pinyon Script',cursive;text-transform:none}
+h2{overflow-wrap:anywhere;font-size:clamp(2.7rem,8vw,5.2rem);margin-bottom:1.75rem}
+h3{font-size:1.65rem;margin-bottom:.6rem;line-height:1.08}
+p{margin:0 0 1rem;max-width:65ch}
+.wrap{max-width:1040px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:4.5rem}
+header{padding-block:4rem}
+.hero{background:var(--forest);color:var(--mint);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 4rem)}
+.hg{display:grid;grid-template-columns:1.4fr .8fr;gap:3rem;align-items:center}
+.hg>*,.grid>*{min-width:0}
+h1{font-size:clamp(2.9rem,9vw,6.4rem);margin:1rem 0 1.5rem}
+.tag{display:inline-flex;align-items:center;gap:.6rem;font-size:1.05rem}
+.star{display:inline-block;width:1.5em;height:1.5em;flex:none;background:var(--mint);clip-path:polygon(50% 0,57% 24%,75% 7%,69% 31%,93% 25%,76% 43%,100% 50%,76% 57%,93% 75%,69% 69%,75% 93%,57% 76%,50% 100%,43% 76%,25% 93%,31% 69%,7% 75%,24% 57%,0 50%,24% 43%,7% 25%,31% 31%,25% 7%,43% 24%)}
+.cover{position:relative}
+.cover .frame{border-radius:50% 50% 0 0/32% 32% 0 0;background:#000;overflow:hidden;box-shadow:-9px 0 0 var(--orange)}
+.cover img{display:block;width:100%}
+.cover .star{position:absolute;width:88px;height:88px;right:-10px;bottom:-24px;background:var(--lilac)}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(3,1fr)}
+.box{padding:1.5rem}
+.box p:last-child{margin:0}
+.facts{padding-block:3.5rem 1rem;gap:0}
+.facts .box{border-block:1.5px solid var(--ink)}
+.facts .box+.box{border-left:1.5px solid var(--ink)}
+.white{border-top:1.5px solid var(--ink);padding:1.2rem 0 0}
+.flow{list-style:none;padding:0;margin:.5rem 0 2.5rem;display:flex;flex-wrap:wrap;gap:.8rem;counter-reset:s}
+.flow li{counter-increment:s;flex:1 1 170px;padding:1.1rem;background:var(--stone);font-weight:600;line-height:1.4}
+.flow li::before{content:counter(s);display:block;font:400 2.8rem/1 'Instrument Serif',serif;margin-bottom:.5rem}
+.flow.new li{background:var(--sage);color:#fff}
+.lilac{background:var(--lilac)}
+.sage{background:var(--sage);color:var(--cream)}
+.card{background:var(--cream);color:var(--ink)}
+.rules{padding-block:2.5rem}
+.rules .wrap{border-block:1.5px solid var(--ink);padding-block:3rem}
+.stone{background:var(--stone)}
+.quote{font-style:italic;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.55;max-width:48ch}
+.dark{background:var(--forest);color:var(--mint)}
+video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+figure{margin:0}
+figcaption{margin-top:.9rem;padding-top:.8rem;border-top:1.5px solid var(--mint);font-size:.95rem}
+.end{background:var(--lilac)}
+.end ul{padding:0;list-style:none;margin:2rem 0 0}
+.end li{display:flex;gap:1rem;align-items:flex-start;border-top:1.5px solid var(--ink);padding:1.2rem 0}
+.end li .star{background:var(--forest);width:1.4rem;height:1.4rem;margin-top:.15rem}
+@media(max-width:720px){.hg,.grid{grid-template-columns:1fr}.facts{gap:0}.facts .box{border-bottom:0}.facts .box+.box{border-left:0}.facts .box:last-child{border-bottom:1.5px solid var(--ink)}.cover{max-width:290px;width:100%;margin:auto}figure{max-width:380px;width:100%;margin:auto}section{padding-block:3rem}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2rem}
+.proj{display:block;color:var(--ink);text-decoration:none;border-top:1.5px solid var(--ink);padding-top:1.25rem}
+.proj img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:1rem}
+.proj h2{font-size:2.2rem;line-height:1.08;margin:0 0 .75rem;overflow-wrap:normal}
+.proj span{text-decoration:underline;font-weight:600}
+.proj:focus-visible{outline:3px solid var(--forest);outline-offset:6px}
+</style>
+</head>
+<body>
+
+
+<header class="hero"><div class="wrap"><span class="tag"><span class="star"></span>Cases de produto e 3D</span><h1>Giovana Goulart</h1><p>Portfólio de cases de produto e 3D.</p><p><a href="https://www.behance.net/giovanagoulart" style="color:inherit">Behance</a> · <a href="https://github.com/giogoulartff" style="color:inherit">GitHub</a></p></div></header>
+<main><section><div class="wrap cards"><a class="proj" href="migracao/index.html"><img src="migracao/media/azul.jpg" alt="" style="object-position:center 30%"><h2>Da modelagem tradicional ao 3D</h2><p>Apoio à adoção do CLO 3D na Renner.</p><span>Ver case</span></a><a class="proj" href="manequins/index.html"><img src="manequins/media/conjunto.jpg" alt="" style="object-position:center"><h2>Manequins 3D com biotipos mais reais</h2><p>Modelagem e escultura 3D de manequins na Renner.</p><span>Ver case</span></a></div></section></main>
+
+</body>
+</html>

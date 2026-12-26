@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Do molde ao 3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;1,400&family=Instrument+Serif&family=Pinyon+Script&display=swap">
+<style>
+/* Identidade do Sales Kit: creme com fios, sálvia, lilás, menta, laranja e estrelas de 12 pontas */
+:root{--cream:#fbf9e9;--sage:#6e7d63;--forest:#34462f;--lilac:#d9c6ff;--mint:#c9edb9;--orange:#ff914d;--stone:#dddcd8;--ink:#14130f;color-scheme:light}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,sans-serif}
+*{box-sizing:border-box}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;text-transform:uppercase;line-height:.98;margin:0;text-wrap:balance}
+h1 i,h2 i{display:block;font:400 .68em/1.15 'Pinyon Script',cursive;text-transform:none}
+h2{overflow-wrap:anywhere;font-size:clamp(2.7rem,8vw,5.2rem);margin-bottom:1.75rem}
+h3{font-size:1.65rem;margin-bottom:.6rem;line-height:1.08}
+p{margin:0 0 1rem;max-width:65ch}
+.wrap{max-width:1040px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:4.5rem}
+header{padding-block:4rem}
+.hero{background:var(--forest);color:var(--mint);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 4rem)}
+.hg{display:grid;grid-template-columns:1.4fr .8fr;gap:3rem;align-items:center}
+.hg>*,.grid>*{min-width:0}
+h1{font-size:clamp(2.9rem,9vw,6.4rem);margin:1rem 0 1.5rem}
+.tag{display:inline-flex;align-items:center;gap:.6rem;font-size:1.05rem}
+.star{display:inline-block;width:1.5em;height:1.5em;flex:none;background:var(--mint);clip-path:polygon(50% 0,57% 24%,75% 7%,69% 31%,93% 25%,76% 43%,100% 50%,76% 57%,93% 75%,69% 69%,75% 93%,57% 76%,50% 100%,43% 76%,25% 93%,31% 69%,7% 75%,24% 57%,0 50%,24% 43%,7% 25%,31% 31%,25% 7%,43% 24%)}
+.cover{position:relative}
+.cover .frame{border-radius:50% 50% 0 0/32% 32% 0 0;background:#000;overflow:hidden;box-shadow:-9px 0 0 var(--orange)}
+.cover img{display:block;width:100%}
+.cover .star{position:absolute;width:88px;height:88px;right:-10px;bottom:-24px;background:var(--lilac)}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(3,1fr)}
+.box{padding:1.5rem}
+.box p:last-child{margin:0}
+.facts{padding-block:3.5rem 1rem;gap:0}
+.facts .box{border-block:1.5px solid var(--ink)}
+.facts .box+.box{border-left:1.5px solid var(--ink)}
+.white{border-top:1.5px solid var(--ink);padding:1.2rem 0 0}
+.flow{list-style:none;padding:0;margin:.5rem 0 2.5rem;display:flex;flex-wrap:wrap;gap:.8rem;counter-reset:s}
+.flow li{counter-increment:s;flex:1 1 170px;padding:1.1rem;background:var(--stone);font-weight:600;line-height:1.4}
+.flow li::before{content:counter(s);display:block;font:400 2.8rem/1 'Instrument Serif',serif;margin-bottom:.5rem}
+.flow.new li{background:var(--sage);color:#fff}
+.lilac{background:var(--lilac)}
+.sage{background:var(--sage);color:var(--cream)}
+.card{background:var(--cream);color:var(--ink)}
+.rules{padding-block:2.5rem}
+.rules .wrap{border-block:1.5px solid var(--ink);padding-block:3rem}
+.stone{background:var(--stone)}
+.quote{font-style:italic;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.55;max-width:48ch}
+.dark{background:var(--forest);color:var(--mint)}
+video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+figure{margin:0}
+figcaption{margin-top:.9rem;padding-top:.8rem;border-top:1.5px solid var(--mint);font-size:.95rem}
+.end{background:var(--lilac)}
+.end ul{padding:0;list-style:none;margin:2rem 0 0}
+.end li{display:flex;gap:1rem;align-items:flex-start;border-top:1.5px solid var(--ink);padding:1.2rem 0}
+.end li .star{background:var(--forest);width:1.4rem;height:1.4rem;margin-top:.15rem}
+@media(max-width:720px){.hg,.grid{grid-template-columns:1fr}.facts{gap:0}.facts .box{border-bottom:0}.facts .box+.box{border-left:0}.facts .box:last-child{border-bottom:1.5px solid var(--ink)}.cover{max-width:290px;width:100%;margin:auto}figure{max-width:380px;width:100%;margin:auto}section{padding-block:3rem}}
+</style>
+</head>
+<body>
+
+
+<nav style="background:#fbf9e9;padding:.9rem 20px;border-bottom:1.5px solid #14130f"><a href="../index.html" style="color:#14130f">← Voltar ao portfólio</a></nav>
+<header class="hero"><div class="wrap hg">
+  <div>
+    <span class="tag"><span class="star"></span>Case de portfólio</span>
+    <h1><i>Da modelagem </i>tradicional ao 3D</h1>
+    <p>Apoio à adoção do CLO 3D na Renner. Como Analista de Produtos Digitais, em um projeto de cerca de 1 ano, apoiei a migração de modelagens e pilotos tradicionais para o digital.</p>
+    <p>Em cerca de 3 marcas da empresa, trabalhei com 5 a 10 pessoas, entre modelistas e estilistas, na demonstração do CLO 3D.</p>
+  </div>
+  <div class="cover"><div class="frame"><img src="media/azul.jpg" alt="Look em 3D com jaqueta azul, top escuro e legging azul"></div><span class="star"></span></div>
+</div></header>
+
+<main>
+<div class="wrap facts grid">
+  <div class="box"><h3>Meu papel</h3><p>Demonstração do software, orientação das equipes na introdução do programa e ajustes colaborativos de peças em 3D.</p></div>
+  <div class="box"><h3>Ferramentas</h3><p>CLO 3D e moldes do Audaces. Na fase de acabamento e apresentação, Blender.</p></div>
+  <div class="box"><h3>Resultado observado</h3><p>Aprovação de peças reduzida de meses para semanas em parte dos casos, com menos pilotos.</p></div>
+</div>
+
+<section><div class="wrap">
+  <h2><i>O que mudou </i>no processo</h2>
+  <p>No processo tradicional, os sucessivos ciclos de ajuste até a aprovação consumiam tempo e material.</p>
+  <h3>Antes</h3>
+  <ol class="flow"><li>Modelagem no Audaces</li><li>Impressão</li><li>Teste em tecido piloto</li><li>Ajustes até a aprovação</li></ol>
+  <h3>Com o 3D</h3>
+  <ol class="flow new"><li>Moldes do Audaces importados no CLO 3D</li><li>Ajustes simulados em tempo real</li><li>Prova física, com menos pilotos</li></ol>
+</div></section>
+
+<section class="lilac"><div class="wrap">
+  <h2><i>Desafios de </i>adoção</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+    <div class="box white"><h3>Receio da tecnologia</h3><p>A curva de aprendizagem do CLO 3D gerava receio entre as pessoas.</p></div>
+    <div class="box white"><h3>Expectativas irreais</h3><p>Havia a expectativa de ganhos imediatos nos prazos, e eventuais atrasos podiam se tornar argumento contra a implementação.</p></div>
+  </div>
+</div></section>
+
+<section class="rules"><div class="wrap">
+  <h2><i>O que </i>eu fiz</h2>
+  <div class="grid">
+    <div class="box white"><h3>Demonstrações</h3><p>Organizei demonstrações práticas do software, com reuniões marcadas pelo meu gerente.</p></div>
+    <div class="box white"><h3>Do molde à simulação</h3><p>Importei moldes do Audaces para o CLO 3D e mostrei em tempo real os ajustes simulados no protótipo digital.</p></div>
+    <div class="box white"><h3>Coleções fitness</h3><p>Adaptei peças-base no CLO 3D, com variações de cores e colorways e inclusão de detalhes como costuras e etiquetas.</p></div>
+  </div>
+  <p style="margin-top:1.5rem"><b>Time:</b> atuei principalmente na execução, em colaboração com meu gerente, responsável pelo agendamento das reuniões, e com uma analista pleno, que orientava as etapas do meu trabalho.</p>
+</div></section>
+
+<section class="sage"><div class="wrap">
+  <h2><i>Estratégias de </i>apoio à adoção</h2>
+  <div class="grid">
+    <div class="box card"><h3>Conexão com o físico</h3><p>Reforcei que o digital, especialmente o CLO 3D, reproduz ferramentas do processo físico e que a adaptação passava pela familiarização com a interface.</p></div>
+    <div class="box card"><h3>Mudança de linguagem</h3><p>Adaptamos a comunicação, com menos termos técnicos e mais referências às ferramentas da modelagem física.</p></div>
+    <div class="box card"><h3>Outras possibilidades</h3><p>Sugeri usar outros softwares, como o Blender na montagem de vitrines. A sugestão foi colocada em prática, mas o Blender logo foi descartado, e o método aplicado passou a ser com a Unreal Engine.</p></div>
+  </div>
+</div></section>
+
+<section class="stone"><div class="wrap">
+  <h2>Resultados</h2>
+  <div>
+    <p class="quote">O tempo de produção diminuiu, e houve peças cuja aprovação passou de meses para semanas. Também houve redução no número de pilotos e nas reprovações na prova física.</p>
+    <p><small>Resultados qualitativos, com base na minha observação durante o projeto.</small></p>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <h2><i>Do acabamento </i>à apresentação</h2>
+  <p>Nesta etapa, colaborei na finalização dos acabamentos e na criação de colorways. Também importei as peças para o Blender para o trabalho de texturização, animação, renderização e apresentação. As peças são resultado de um trabalho colaborativo.</p>
+  <div class="grid" style="margin-top:2rem">
+    <figure><video src="media/azul.mp4" poster="media/azul.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>Visualização de look esportivo em 3D, com destaque para recortes, zíper e capuz.</figcaption></figure>
+    <figure><video src="media/preta.mp4" poster="media/preta.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>Animação de corrida para apresentar o look e a textura da jaqueta em movimento.</figcaption></figure>
+    <figure><video src="media/roxo.mp4" poster="media/roxo.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>Apresentação em 3D com destaque para costuras, recortes e as costas do top.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <h2>Aprendizados</h2>
+  <p>A experiência ampliou minha visão sobre produto. Em um próximo projeto, minhas prioridades seriam:</p>
+  <ul>
+    <li><span class="star"></span><span><b>Conduzir a iniciativa com visão de produto,</b> com foco em resultados.</span></li>
+    <li><span class="star"></span><span><b>Ampliar minha participação na pesquisa</b> para quantificar os resultados.</span></li>
+    <li><span class="star"></span><span><b>Defender propostas de melhoria com mais firmeza,</b> buscando uma implementação mais eficaz.</span></li>
+  </ul>
+</div></section>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Corpos mais reais</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;1,400&family=Instrument+Serif&family=Pinyon+Script&display=swap">
+<style>
+/* Identidade do Sales Kit: creme com fios, sálvia, lilás, menta, laranja e estrelas de 12 pontas */
+:root{--cream:#fbf9e9;--sage:#6e7d63;--forest:#34462f;--lilac:#d9c6ff;--mint:#c9edb9;--orange:#ff914d;--stone:#dddcd8;--ink:#14130f;color-scheme:light}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,sans-serif}
+*{box-sizing:border-box}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;text-transform:uppercase;line-height:.98;margin:0;text-wrap:balance}
+h1 i,h2 i{display:block;font:400 .68em/1.15 'Pinyon Script',cursive;text-transform:none}
+h2{overflow-wrap:anywhere;font-size:clamp(2.7rem,8vw,5.2rem);margin-bottom:1.75rem}
+h3{font-size:1.65rem;margin-bottom:.6rem;line-height:1.08}
+p{margin:0 0 1rem;max-width:65ch}
+.wrap{max-width:1040px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:4.5rem}
+header{padding-block:4rem}
+.hero{background:var(--forest);color:var(--mint);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 4rem)}
+.hg{display:grid;grid-template-columns:1.4fr .8fr;gap:3rem;align-items:center}
+.hg>*,.grid>*{min-width:0}
+h1{font-size:clamp(2.9rem,9vw,6.4rem);margin:1rem 0 1.5rem}
+.tag{display:inline-flex;align-items:center;gap:.6rem;font-size:1.05rem}
+.star{display:inline-block;width:1.5em;height:1.5em;flex:none;background:var(--mint);clip-path:polygon(50% 0,57% 24%,75% 7%,69% 31%,93% 25%,76% 43%,100% 50%,76% 57%,93% 75%,69% 69%,75% 93%,57% 76%,50% 100%,43% 76%,25% 93%,31% 69%,7% 75%,24% 57%,0 50%,24% 43%,7% 25%,31% 31%,25% 7%,43% 24%)}
+.cover{position:relative}
+.cover .frame{border-radius:50% 50% 0 0/32% 32% 0 0;background:#000;overflow:hidden;box-shadow:-9px 0 0 var(--orange)}
+.cover img{display:block;width:100%}
+.cover .star{position:absolute;width:88px;height:88px;right:-10px;bottom:-24px;background:var(--lilac)}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(3,1fr)}
+.box{padding:1.5rem}
+.box p:last-child{margin:0}
+.facts{padding-block:3.5rem 1rem;gap:0}
+.facts .box{border-block:1.5px solid var(--ink)}
+.facts .box+.box{border-left:1.5px solid var(--ink)}
+.white{border-top:1.5px solid var(--ink);padding:1.2rem 0 0}
+.flow{list-style:none;padding:0;margin:.5rem 0 2.5rem;display:flex;flex-wrap:wrap;gap:.8rem;counter-reset:s}
+.flow li{counter-increment:s;flex:1 1 170px;padding:1.1rem;background:var(--stone);font-weight:600;line-height:1.4}
+.flow li::before{content:counter(s);display:block;font:400 2.8rem/1 'Instrument Serif',serif;margin-bottom:.5rem}
+.flow.new li{background:var(--sage);color:#fff}
+.lilac{background:var(--lilac)}
+.sage{background:var(--sage);color:var(--cream)}
+.card{background:var(--cream);color:var(--ink)}
+.rules{padding-block:2.5rem}
+.rules .wrap{border-block:1.5px solid var(--ink);padding-block:3rem}
+.stone{background:var(--stone)}
+.quote{font-style:italic;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.55;max-width:48ch}
+.dark{background:var(--forest);color:var(--mint)}
+video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+figure{margin:0}
+figcaption{margin-top:.9rem;padding-top:.8rem;border-top:1.5px solid var(--mint);font-size:.95rem}
+.end{background:var(--lilac)}
+.end ul{padding:0;list-style:none;margin:2rem 0 0}
+.end li{display:flex;gap:1rem;align-items:flex-start;border-top:1.5px solid var(--ink);padding:1.2rem 0}
+.end li .star{background:var(--forest);width:1.4rem;height:1.4rem;margin-top:.15rem}
+@media(max-width:720px){.hg,.grid{grid-template-columns:1fr}.facts{gap:0}.facts .box{border-bottom:0}.facts .box+.box{border-left:0}.facts .box:last-child{border-bottom:1.5px solid var(--ink)}.cover{max-width:290px;width:100%;margin:auto}figure:not(.shot){max-width:380px;width:100%;margin:auto}section{padding-block:3rem}}
+.cover figcaption{border:0;color:var(--mint);max-width:30ch}
+.list{padding:0;list-style:none;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));column-gap:2rem}
+.list li{display:flex;gap:1rem;border-top:1.5px solid var(--ink);padding:1.2rem 0}
+.list .star{background:var(--forest);width:1.4rem;height:1.4rem;margin-top:.15rem}
+.shot img{display:block;width:100%;height:auto}
+.shot+.shot{margin-top:3rem}
+.shot.narrow{max-width:720px;margin-inline:auto}
+</style>
+</head>
+<body>
+
+
+<nav style="background:#fbf9e9;padding:.9rem 20px;border-bottom:1.5px solid #14130f"><a href="../index.html" style="color:#14130f">← Voltar ao portfólio</a></nav>
+<header class="hero"><div class="wrap hg">
+  <div>
+    <span class="tag"><span class="star"></span>Case de portfólio</span>
+    <h1><i>Manequins 3D com </i>biotipos mais reais</h1>
+    <p>Na Renner, conduzi a frente de modelagem e escultura 3D de manequins que buscavam representar corpos mais reais, atendendo às medidas das normas ABNT. Tomei decisões de modelagem e ajuste em conjunto com representantes das marcas. Os manequins foram testados no CLO 3D, impressos em tamanho real e usados na modelagem de roupas.</p>
+  </div>
+  <figure><div class="cover"><div class="frame"><img src="media/detalhe.jpg" alt="Dois manequins impressos vistos de lado, um deles de gestante"></div><span class="star"></span></div><figcaption style="border:0;margin-top:1.25rem;color:var(--mint)">Detalhe de dois biotipos impressos, incluindo o de gestante.</figcaption></figure>
+</div></header>
+
+<main>
+<div class="wrap facts grid">
+  <div class="box"><h3>Problema</h3><p>Os manequins anteriores seguiam as normas, mas não apresentavam biotipos que correspondessem a corpos reais. Isso impactava diretamente as modelagens.</p></div>
+  <div class="box"><h3>Quem usaria</h3><p>Modelistas e estilistas da Renner, para desenvolver modelagens baseadas em corpos mais reais. Como os manequins eram usados nessa etapa, o projeto teve impacto direto no desenvolvimento do produto final: as roupas.</p></div>
+  <div class="box"><h3>Desafio</h3><p>Combinar dois requisitos: atender às medidas das normas ABNT e representar corpos reais.</p></div>
+</div>
+
+<section><div class="wrap">
+  <h2><i>Referências de </i>corpos reais</h2>
+  <p>Usamos como referência escaneamentos de corpos reais, com várias pessoas de um mesmo tamanho.</p>
+</div></section>
+
+<section class="lilac"><div class="wrap">
+  <h2><i>Meu </i>papel</h2>
+  <ul class="list">
+    <li><span class="star"></span><span>Modelagem e escultura 3D dos manequins</span></li>
+    <li><span class="star"></span><span>Decisões sobre como modelar os manequins e ajustá-los à tabela de medidas, em conjunto com representantes das marcas</span></li>
+    <li><span class="star"></span><span>Trabalho com os setores plus size, infantil, masculino, feminino e gestante</span></li>
+    <li><span class="star"></span><span>Organização dos arquivos</span></li>
+    <li><span class="star"></span><span>Ajustes e entrega dos arquivos à empresa responsável pela impressão</span></li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Processo</h2>
+  <ol class="flow new"><li>Referência em escaneamentos de várias pessoas de um mesmo tamanho</li><li>Modelagem, escultura e ajuste à tabela de medidas, com os representantes das marcas</li><li>Teste de todos os manequins no CLO 3D antes da impressão</li><li>Entrega dos arquivos para impressão</li><li>Uso dos manequins impressos na modelagem de roupas</li></ol>
+</div></section>
+
+<section class="stone"><div class="wrap">
+  <h2>Resultado</h2>
+  <div class="grid">
+    <div class="box white"><h3>No físico</h3><p>Os manequins foram impressos e usados para modelar roupas.</p></div>
+    <div class="box white"><h3>No digital</h3><p>Os modelos 3D puderam ser importados para o banco virtual e usados na modelagem de roupas no CLO 3D.</p></div>
+    <div class="box white"><h3>Recepção</h3><p>O resultado teve boa aceitação entre os representantes das marcas, com destaque para o interesse na facilidade de ajuste dos manequins no ambiente virtual.</p></div>
+  </div>
+</div></section>
+
+<section class="sage"><div class="wrap">
+  <h2><i>Valor no </i>ambiente virtual</h2>
+  <div class="grid">
+    <div class="box card"><h3>Customização</h3><p>Os manequins podiam ser totalmente customizados.</p></div>
+    <div class="box card"><h3>Agilidade</h3><p>Modificar um manequim no virtual era muito mais rápido do que encomendar um novo.</p></div>
+    <div class="box card"><h3>Escala da modelagem</h3><p>No CLO 3D, era possível visualizar rapidamente uma mesma peça em vários tamanhos para aprovar a escala.</p></div>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <h2><i>Do digital </i>ao físico</h2>
+  <figure class="shot narrow"><img src="media/perfis_adultos.jpg" width="1349" height="2010" loading="lazy" alt="Vistas de perfil de nove modelos 3D adultos, femininos e masculinos, com diferentes volumes corporais"><figcaption>Modelos 3D: parte dos biotipos adultos, incluindo plus size femininos e masculino, em vista de perfil.</figcaption></figure>
+  <figure class="shot"><img src="media/conjunto.jpg" width="1402" height="768" loading="lazy" alt="Conjunto de manequins em tamanho real, com biotipos adultos e infantis"><figcaption>Resultado físico: conjunto de manequins em tamanho real.</figcaption></figure>
+</div></section>
+</main>
+
+</body>
+</html>
