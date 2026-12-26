@@ -1,8 +1,3 @@
-# Giovana Goulart | Portfólio
-
-Portfólio de cases de produto e 3D. Designer UI/UX, formada em Design de Animação (Faculdade Méliès) e pós-graduanda em Digital Product Management (FIAP).
-
-**Site:** _adicionar o link do GitHub Pages ou do Netlify aqui_
 **Behance:** https://www.behance.net/giovanagoulart
 
 ## Cases
